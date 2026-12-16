@@ -12,7 +12,7 @@ Weigh (0.1 g scale, tare between oils): 200.0 g soy-paraffin wax; fragrance 16.0
 2. Melt wax in bain-marie, never direct heat, to 75 C; off heat.
 3. At 65 C add fragrance; stir slowly 2 min, scraping base/sides, so oil binds, not pools.
 4. At 55-60 C pour down jar wall to 10 mm below rim; recentre wick, cool 24 h. Poke sinkholes by wick; top up with reserved wax.
-5. Lid, cure 7 days. Trim 5 mm each burn; first burn 2-3 h till pool reaches glass.
+5. Lid, cure 7 days (10 for full throw). Trim 5 mm each burn; first burn 2-3 h till pool reaches glass, no tunnelling.
 Safety: heatproof surface, away from curtains/drafts, never unattended, 4 h max; retire at 12 mm wax left.
 """
 
